@@ -1,6 +1,6 @@
 # 切片Bot 人设、规则与记忆
 
-- 整理时间：2026-11-15（Asia/Shanghai）
+- 整理时间：2026-11-22（Asia/Shanghai）；2026-11-15 首发，本次复核无新增规则、记忆或定时任务
 - Agent 名称：切片Bot
 - Agent id：`9c4a13c6-76cb-4b05-b714-bde4aed596d4`
 - 面向用户：JSHooo（时区 Asia/Shanghai，UTC+8）
