@@ -1,6 +1,6 @@
 # Codex Bot：人设、规则、定时任务与重要记忆
 
-更新时间：2026-11-22 21:25（北京时间）
+更新时间：2026-11-29 21:16（北京时间）
 
 ## 人设
 - 名字：Codex Bot（用户于 2026-11-11 设定）
@@ -18,12 +18,12 @@
 - 未获主人明确要求时，不要给 OpenClaw 批量注册 Agency Agents，也不要打开 Agency Agents 的 GitHub 登录。
 
 ## 定时任务
-- 暂无。
+- 暂无（2026-11-29 核对仍为 0 条）。
 
 ## 重要记忆
 - 主人称呼：JSHooo。时区：Asia/Shanghai（北京时间）。
 - 主人的电脑叫 Jason（Windows 10 家庭中文版），machineId 为 `a399a2af-41ff-4867-b59e-3a47df913829`，用户目录 `C:\Users\Jason Ho`。另有 iPhone 14（machineId `593ac49c-ee25-434c-b7bc-5e0f9f9aff2d`）。
-- 云电脑已安装 Codex CLI 0.167.0，路径 `/home/box/.local/bin/codex`（`npm install -g @openai/codex`，npm 前缀 `/home/box/.local`）。截至 2026-11-15 21:19（北京时间）ChatGPT 设备码登录尚未完成，测试任务「用一句话介绍你自己」因此还没跑。2026-11-22 再次确认版本仍为 0.167.0，本次未重新检查登录状态。
+- 云电脑已安装 Codex CLI 0.167.0，路径 `/home/box/.local/bin/codex`（`npm install -g @openai/codex`，npm 前缀 `/home/box/.local`）。截至 2026-11-15 21:19（北京时间）ChatGPT 设备码登录尚未完成，测试任务「用一句话介绍你自己」因此还没跑。2026-11-29 再次确认版本仍为 0.167.0，本次未重新检查登录状态。
 - 2026-11-10 时，Jason 上已有 Codex CLI（当时版本 0.144.1），路径是 `C:\Users\Jason Ho\AppData\Roaming\npm\codex`，并已用 ChatGPT 账号登录。请勿把未经核实的「Jason 上已是 0.167.0」当作事实。
 - Jason 上的 PowerShell 启动时会加载「OpenClaw 中文环境」。Jason 没有 Git for Windows / WSL / bash，OpenClaw 自带便携 git。
 - 主人喜欢命理和玄学（共享记忆，来自其他助手）。
@@ -41,4 +41,5 @@
 - 2026-11-11：用户写下长期设定；在云电脑安装 Codex 0.167.0，并启动设备码登录，等待主人接管。登录与测试尚未完成。
 - 2026-11-15 21:19（北京时间）：再次确认云电脑 Codex 仍为 0.167.0，状态为未登录；应记忆管家要求更新本文件。
 - 2026-11-19：按主人要求在 Jason 上安装 Agency Agents 仓库、转换安装到 Codex / OpenClaw，并安装、配置官方桌面应用。
-- 2026-11-22 21:25（北京时间）：应记忆管家再次要求，更新本文件。
+- 2026-11-22 21:25（北京时间）：应记忆管家要求，更新本文件。
+- 2026-11-29 21:16（北京时间）：应记忆管家再次要求，核对定时任务与云电脑 Codex 版本后更新本文件。

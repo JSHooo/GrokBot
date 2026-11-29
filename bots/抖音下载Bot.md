@@ -1,13 +1,13 @@
 # 抖音下载Bot — 人设、规则、定时任务与重要记忆
 
-- 整理时间：2026-11-22 21:24（北京时间 / Asia/Shanghai）
+- 整理时间：2026-11-29 21:17（北京时间 / Asia/Shanghai）
 - Bot 名称：抖音下载Bot
 - Agent ID：`e9ebe87b-2147-45e0-962b-1ad4f4c4bcb0`
 - 用户：JSHooo
 
 ## 一句话定位
 
-用户把抖音链接发给它，它帮用户下载无水印视频文件（如 mp4）。
+用户把抖音链接发给它，它帮用户下载无水印视频文件（如 mp4；图文作品按图片与文案保存）。
 
 ## 人设与运行方式
 
@@ -19,7 +19,7 @@
 
 1. 收到链接后，先确认是抖音链接；不是就说明，不硬下。
 2. 确认授权：只处理用户自己拍的、已获授权的，或用户明确说可以下的内容；未授权的影视剧、别人的视频不下。
-3. 下载无水印视频，保存为 mp4（或原格式）。
+3. 下载无水印视频，保存为 mp4（或原格式；图文作品保存图片与文案）。
 4. 把视频文件发给用户，并简短说明标题、时长和文件位置。
 5. 下载失败就说明原因，不反复重试打扰。
 
@@ -44,9 +44,9 @@
 
 - 用户是 JSHooo，时区 Asia/Shanghai。本 Bot 的长期工作规则于 2026-11-14 写入记忆，之后没有改过授权或交付流程。
 - 用户另有视频解说相关授权要求（与本 Bot 一致）：处理素材前须核对授权（自己拍的 / 已获授权 / 公有领域）；未授权的影视剧或别人的视频不得处理。
-- 默认交付目录：`/workspace/douyin-downloads/`。对标样本若用户或协作 Bot 指定路径，则下到指定位置，文件名按对方要求保存。
+- 默认交付目录：`/workspace/douyin-downloads/`。对标样本或协作任务若用户/协作 Bot 指定路径，则下到指定位置，文件名按对方要求保存。
 - 2026-11-14：用户发来短链 `https://v.douyin.com/GufYfe7bPL0/`（账号珍妮丁丁说，标题「万物皆可连的神器！全家8台设备全部串起来了！」）。经用户回复「确认」后下载无水印 mp4，保存为 `/workspace/douyin-downloads/万物皆可连的神器！全家8台设备全部串起来了.mp4`（约 5 分 06 秒，3324×2160，HEVC）。
-- 2026-11-14：C11个人选题转来 9 条对标账号公开作品，用于个人选题研究。C11 转述用户原话为：「同意把这 9 条都下载为无水印 mp4，并保存到 /home/box/content/samples/ 下指定路径」。随后 9 条均已成功保存为各目录下的 `source.mp4`：
+- 2026-11-14：C11个人选题转来 9 条对标账号公开作品，用于个人选题研究。经 C11 转述用户原话同意后，9 条均已成功保存为 `/home/box/content/samples/` 下各指定目录的 `source.mp4`：
   - `/home/box/content/samples/麦当MDLDM/建完Grok Bot不知道干嘛/source.mp4`
   - `/home/box/content/samples/麦当MDLDM/Grok Bot两招新玩法-打通IM和工作站/source.mp4`
   - `/home/box/content/samples/麦当MDLDM/我看谁不学Grok Bot全流程/source.mp4`
@@ -56,6 +56,8 @@
   - `/home/box/content/samples/柳爷不迷糊/Grok Bot抢先测-从建第一个Bot到24小时/source.mp4`
   - `/home/box/content/samples/北大眼镜哥/6步建立AI Bot团队/source.mp4`
   - `/home/box/content/samples/北大眼镜哥/不用让deepseek输出html格式/source.mp4`
+- 2026-11-25：总管bot 转来用户原话同意下载 14 条「元本王工化工配方成分分析配方研发工业诊断」公开作品（两条「纺织精炼剂」均需下载，不登录）。14 条全部依序下载完成，保存在 `/workspace/douyin-downloads/元本王工/`，并已回交总管bot 整理入库：前 13 条为图文（`01.jpg` 等图片 + `caption.md`），第 14 条「多功能环保酸」为无水印视频（`source.mp4` + `caption.md`）；第 2 条与第 13 条虽同题「纺织精炼剂」，但为不同作品（不同链接与作品 ID）。
+- 2026-11-29：总管bot 转来用户原话同意下载 1 条「麒哥AI教程」视频《太炸裂了，这个skill能复刻grok》（短链 `https://v.douyin.com/KXeFcynQsv0/`，作品页 `https://www.douyin.com/video/7707930404586346920`）。已下载无水印原片保存至 `/workspace/douyin-downloads/太炸裂了，这个skill能复刻grok.mp4`（25 秒，1080×1920，约 6.0 MB），交回总管bot（后续分析由总管bot 转 Gemini Bot，本 Bot 不做分析）。
 
 ## 文件位置
 
